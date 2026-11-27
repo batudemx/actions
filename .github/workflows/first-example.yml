@@ -2,7 +2,7 @@ name:  first workflows
 on: push
 jobs:
     first_job:
-        runs_on: ubuntu-latest
+        runs-on: ubuntu-latest
         steps:
             - name: welcome message
               run: echo "my first github actions job"
@@ -12,4 +12,3 @@ jobs:
 
             - name: read the file 
               run: cat README.md
-              
